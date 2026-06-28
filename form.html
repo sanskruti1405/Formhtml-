@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <label for="">Name</label>
+    <input id="a" type="text" />
+    <br /><br />
+
+    <label for="">Surname</label>
+    <input id="b" type="text" />
+    <br /><br />
+
+    <label for="">Email</label>
+    <input id="c" type="email" />
+    <br /><br />
+
+    <label for="">Mobile</label>
+    <input id="d" type="number" />
+    <br /><br />
+
+    <button onclick="sub()">Submit</button>
+
+    <script>
+      let arr = [];
+
+      function sub() {
+        let n = document.getElementById("a").value;
+        let sur = document.getElementById("b").value;
+        let e = document.getElementById("c").value;
+        let mob = document.getElementById("d").value;
+
+        if (n == "") {
+          alert("Name is Required");
+        } else if (sur == "") {
+          alert("Surname is Required");
+        } else if (e == "") {
+          alert("Email is Required");
+        } else if (mob == "") {
+          alert("Mobile Number is Required");
+        } else {
+          alert("Submitted Successfully");
+        }
+
+        let obj = {
+          name: n,
+          s: sur,
+          em: e,
+          m: mob,
+        };
+
+        arr.push(obj);
+        console.log(arr);
+
+        document.getElementById("a").value = "";
+        document.getElementById("b").value = "";
+        document.getElementById("c").value = "";
+        document.getElementById("d").value = "";
+      }
+    </script>
+  </body>
+</html>
